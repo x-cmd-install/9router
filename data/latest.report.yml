@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.5.35"
   latestRelease: "v0.5.35"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:51:35Z
+  collectedAt: 2026-12-04T02:33:11Z
 timeline:
   created: 2026-01-05
   lastCommit: 2026-11-23
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-07-16
   lastPrerelease: 
 popularity:
-  star: 33095
+  star: 33128
   watcher: 144
-  fork: 6489
+  fork: 6499
   release: 73
   contributor: 390
-  pullRequest: 3138
-  issue: 2373
+  pullRequest: 3147
+  issue: 2378
 language:
   JavaScript: 10005641
   CSS: 20352
@@ -31,63 +31,63 @@ language:
 totalBytes: 10034267
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
     mergedPR: 0
-    openPR: 192
-    closedIssue: 23
-    openIssue: 133
+    openPR: 184
+    closedIssue: 20
+    openIssue: 131
     commit: 99
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
     mergedPR: 0
-    openPR: 457
-    closedIssue: 62
-    openIssue: 348
+    openPR: 433
+    closedIssue: 60
+    openIssue: 344
     commit: 233
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 0
     mergedPR: 0
-    openPR: 687
-    closedIssue: 112
-    openIssue: 585
+    openPR: 683
+    closedIssue: 107
+    openIssue: 573
     commit: 408
   last180d:
-    since: 2026-06-05
-    release: 10
+    since: 2026-06-07
+    release: 9
     mergedPR: 1
-    openPR: 1136
-    closedIssue: 271
-    openIssue: 1260
+    openPR: 1137
+    closedIssue: 267
+    openIssue: 1258
     commit: 872
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 73
     mergedPR: 200
-    openPR: 1361
+    openPR: 1366
     closedIssue: 802
-    openIssue: 1571
+    openIssue: 1576
     commit: 1564
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 73
     mergedPR: 200
-    openPR: 1361
+    openPR: 1366
     closedIssue: 802
-    openIssue: 1571
+    openIssue: 1576
     commit: 1604
 total:
   release: 73
   mergedPR: 200
-  openPR: 1361
+  openPR: 1366
   closedIssue: 802
-  openIssue: 1571
+  openIssue: 1576
   commit: 1604
 ---
 path: /home/runner/.x-repo/github.com/decolua/9router
-collectedAt: 2026-12-02T23:51:38Z
+collectedAt: 2026-12-04T02:33:15Z
 loc:
   JavaScript:
     code: 209905
