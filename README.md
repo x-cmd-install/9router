@@ -14,14 +14,14 @@ x install 9router
 
 ## Code insight
 
-Total: **233,175** lines of code across **1737** files in the top 5 languages.
+Total: **237,730** lines of code across **1759** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 216,351 | 21,868 | 25,847 | 1677 |
-| Json | 15,817 | 0 | 0 | 45 |
-| Css | 654 | 57 | 83 | 2 |
-| Svg | 143 | 0 | 1 | 12 |
+| JavaScript | 219,647 | 22,099 | 26,166 | 1697 |
+| Json | 16,397 | 0 | 0 | 45 |
+| Css | 1,331 | 117 | 126 | 2 |
+| Svg | 145 | 0 | 1 | 14 |
 | PowerShell | 108 | 4 | 18 | 1 |
 
 ## Source
@@ -33,26 +33,26 @@ Total: **233,175** lines of code across **1737** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.35` (2026-07-16)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-11
 
 ## Popularity
 
-- **Stars**: 33,339 · **Forks**: 6,550 · **Open issues**: 2,401 · **Contributors**: 410
+- **Stars**: 33,377 · **Forks**: 6,557 · **Open issues**: 2,403 · **Contributors**: 412
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 200 · **Open PRs**: 1385 · **Closed issues**: 810 · **Open issues**: 1591 · **Commits**: 1666
+- **Releases**: 73 · **Merged PRs**: 200 · **Open PRs**: 1388 · **Closed issues**: 812 · **Open issues**: 1591 · **Commits**: 1696
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 167 | 16 | 133 | 97 |
-| last60d | 2026-10-11 | 0 | 0 | 399 | 61 | 329 | 249 |
-| 90d | 2026-09-11 | 0 | 0 | 627 | 100 | 551 | 441 |
-| last180d | 2026-06-13 | 9 | 1 | 1140 | 268 | 1245 | 879 |
-| 360d | 2025-12-15 | 73 | 200 | 1385 | 810 | 1591 | 1626 |
-| last720d | 2024-12-20 | 73 | 200 | 1385 | 810 | 1591 | 1666 |
+| 30d | 2026-11-11 | 0 | 0 | 165 | 15 | 124 | 127 |
+| last60d | 2026-10-12 | 0 | 0 | 389 | 62 | 322 | 279 |
+| 90d | 2026-09-12 | 0 | 0 | 624 | 100 | 541 | 471 |
+| last180d | 2026-06-14 | 8 | 1 | 1142 | 270 | 1241 | 909 |
+| 360d | 2025-12-16 | 73 | 200 | 1388 | 812 | 1591 | 1656 |
+| last720d | 2024-12-21 | 73 | 200 | 1388 | 812 | 1591 | 1696 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for 9router lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:12:43Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:00:30Z._
