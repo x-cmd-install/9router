@@ -37,22 +37,22 @@ Total: **241,585** lines of code across **1782** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 33,549 · **Forks**: 6,532 · **Open issues**: 2,459 · **Contributors**: 417
+- **Stars**: 33,571 · **Forks**: 6,537 · **Open issues**: 2,461 · **Contributors**: 417
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 200 · **Open PRs**: 1446 · **Closed issues**: 825 · **Open issues**: 1634 · **Commits**: 1724
+- **Releases**: 73 · **Merged PRs**: 200 · **Open PRs**: 1449 · **Closed issues**: 825 · **Open issues**: 1636 · **Commits**: 1724
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 182 | 14 | 134 | 149 |
-| last60d | 2026-10-20 | 0 | 0 | 382 | 53 | 295 | 287 |
-| 90d | 2026-09-20 | 0 | 0 | 644 | 96 | 519 | 464 |
-| last180d | 2026-06-22 | 4 | 1 | 1170 | 258 | 1212 | 881 |
-| 360d | 2025-12-24 | 73 | 200 | 1446 | 825 | 1634 | 1684 |
-| last720d | 2024-12-29 | 73 | 200 | 1446 | 825 | 1634 | 1724 |
+| 30d | 2026-11-20 | 0 | 0 | 179 | 13 | 129 | 149 |
+| last60d | 2026-10-21 | 0 | 0 | 375 | 50 | 290 | 287 |
+| 90d | 2026-09-21 | 0 | 0 | 644 | 95 | 517 | 464 |
+| last180d | 2026-06-23 | 4 | 1 | 1169 | 254 | 1202 | 881 |
+| 360d | 2025-12-25 | 73 | 200 | 1449 | 825 | 1636 | 1684 |
+| last720d | 2024-12-30 | 73 | 200 | 1449 | 825 | 1636 | 1724 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for 9router lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:42:20Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:34:37Z._
