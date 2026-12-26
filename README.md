@@ -37,22 +37,30 @@ Total: **247,276** lines of code across **1810** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 33,665 · **Forks**: 6,566 · **Open issues**: 2,481 · **Contributors**: 427
+- **Stars**: 33,684 · **Forks**: 6,564 · **Open issues**: 2,484 · **Contributors**: 426
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 200 · **Open PRs**: 1486 · **Closed issues**: 829 · **Open issues**: 1652 · **Commits**: 1757
+- **Releases**: 73 · **Merged PRs**: 200 · **Open PRs**: 1494 · **Closed issues**: 831 · **Open issues**: 1653 · **Commits**: 1757
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 185 | 13 | 128 | 153 |
-| last60d | 2026-10-26 | 0 | 0 | 387 | 41 | 278 | 270 |
-| 90d | 2026-09-26 | 0 | 0 | 647 | 87 | 488 | 423 |
-| last180d | 2026-06-28 | 3 | 1 | 1181 | 242 | 1175 | 864 |
-| 360d | 2025-12-30 | 73 | 200 | 1486 | 829 | 1652 | 1717 |
-| last720d | 2025-01-04 | 73 | 200 | 1486 | 829 | 1652 | 1757 |
+| 30d | 2026-11-26 | 0 | 0 | 186 | 15 | 124 | 153 |
+| last60d | 2026-10-27 | 0 | 0 | 392 | 42 | 274 | 270 |
+| 90d | 2026-09-27 | 0 | 0 | 633 | 87 | 480 | 423 |
+| last180d | 2026-06-29 | 3 | 1 | 1186 | 241 | 1164 | 864 |
+| 360d | 2025-12-31 | 73 | 200 | 1494 | 831 | 1653 | 1717 |
+| last720d | 2025-01-05 | 73 | 200 | 1494 | 831 | 1653 | 1757 |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/9router). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.5.119` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +71,4 @@ Install metadata for 9router lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:59:11Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:37:57Z._
