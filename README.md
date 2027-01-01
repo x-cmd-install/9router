@@ -14,13 +14,13 @@ x install 9router
 
 ## Code insight
 
-Total: **247,276** lines of code across **1810** files in the top 5 languages.
+Total: **250,750** lines of code across **1838** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 229,138 | 22,385 | 26,962 | 1747 |
-| Json | 16,428 | 0 | 0 | 45 |
-| Css | 1,355 | 126 | 139 | 3 |
+| JavaScript | 231,738 | 22,261 | 27,178 | 1774 |
+| Json | 17,268 | 0 | 0 | 45 |
+| Css | 1,389 | 129 | 147 | 4 |
 | Svg | 145 | 0 | 1 | 14 |
 | PowerShell | 108 | 4 | 18 | 1 |
 
@@ -33,34 +33,26 @@ Total: **247,276** lines of code across **1810** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.35` (2026-07-16)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 33,800 · **Forks**: 6,597 · **Open issues**: 2,499 · **Contributors**: 426
+- **Stars**: 33,833 · **Forks**: 6,609 · **Open issues**: 2,502 · **Contributors**: 430
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 200 · **Open PRs**: 1526 · **Closed issues**: 835 · **Open issues**: 1664 · **Commits**: 1757
+- **Releases**: 73 · **Merged PRs**: 200 · **Open PRs**: 1533 · **Closed issues**: 836 · **Open issues**: 1666 · **Commits**: 1802
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 207 | 15 | 125 | 134 |
-| last60d | 2026-11-01 | 0 | 0 | 387 | 44 | 256 | 255 |
-| 90d | 2026-10-02 | 0 | 0 | 637 | 85 | 467 | 386 |
-| last180d | 2026-07-04 | 2 | 1 | 1180 | 236 | 1128 | 840 |
-| 360d | 2026-01-05 | 73 | 200 | 1526 | 835 | 1664 | 1698 |
-| last720d | 2025-01-10 | 73 | 200 | 1526 | 835 | 1664 | 1757 |
-
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/9router). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.5.119` | ⚠️ outdated |
+| 30d | 2026-12-02 | 0 | 0 | 213 | 16 | 124 | 179 |
+| last60d | 2026-11-02 | 0 | 0 | 388 | 42 | 252 | 300 |
+| 90d | 2026-10-03 | 0 | 0 | 640 | 84 | 461 | 431 |
+| last180d | 2026-07-05 | 2 | 1 | 1186 | 234 | 1118 | 885 |
+| 360d | 2026-01-06 | 73 | 200 | 1532 | 836 | 1666 | 1743 |
+| last720d | 2025-01-11 | 73 | 200 | 1533 | 836 | 1666 | 1802 |
 
 ## Improve this data
 
@@ -71,4 +63,4 @@ Install metadata for 9router lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:11:43Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:34:09Z._
