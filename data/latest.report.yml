@@ -2,127 +2,155 @@ about:
   description: "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits."
   license: MIT
   homepage: https://9router.com
-  head: 42a5751
+  head: ae10bda
   archived: false
   latestVersion: "v0.5.35"
   latestRelease: "v0.5.35"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:33:46Z
+  collectedAt: 2027-01-02T07:08:54Z
 timeline:
   created: 2026-01-05
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 2026-07-16
   lastRelease: 2026-07-16
   lastPrerelease: 
 popularity:
-  star: 33833
-  watcher: 128
-  fork: 6609
+  star: 33867
+  watcher: 129
+  fork: 6615
   release: 73
   contributor: 430
-  pullRequest: 3466
+  pullRequest: 3469
   issue: 2502
 language:
-  JavaScript: 11131257
-  CSS: 48761
-  Dockerfile: 4116
-  PowerShell: 4001
+  JavaScript: 13398569
+  Rust: 11745033
+  Python: 489104
+  CSS: 94182
+  PowerShell: 16352
+  Dockerfile: 6771
+  HTML: 1136
   Shell: 157
-totalBytes: 11188292
+totalBytes: 25751304
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
-    openPR: 213
-    closedIssue: 16
-    openIssue: 124
-    commit: 179
+    openPR: 210
+    closedIssue: 15
+    openIssue: 120
+    commit: 181
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
-    openPR: 388
-    closedIssue: 42
-    openIssue: 252
-    commit: 300
+    openPR: 382
+    closedIssue: 43
+    openIssue: 248
+    commit: 302
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
-    openPR: 640
-    closedIssue: 84
-    openIssue: 461
-    commit: 431
+    openPR: 620
+    closedIssue: 86
+    openIssue: 456
+    commit: 433
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 2
     mergedPR: 1
-    openPR: 1186
-    closedIssue: 234
-    openIssue: 1118
-    commit: 885
+    openPR: 1178
+    closedIssue: 235
+    openIssue: 1109
+    commit: 887
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 73
     mergedPR: 200
-    openPR: 1532
-    closedIssue: 836
-    openIssue: 1666
-    commit: 1743
+    openPR: 1527
+    closedIssue: 838
+    openIssue: 1664
+    commit: 1745
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 73
     mergedPR: 200
-    openPR: 1533
-    closedIssue: 836
-    openIssue: 1666
-    commit: 1802
+    openPR: 1528
+    closedIssue: 838
+    openIssue: 1664
+    commit: 1804
 total:
   release: 73
   mergedPR: 200
-  openPR: 1533
-  closedIssue: 836
-  openIssue: 1666
-  commit: 1802
+  openPR: 1528
+  closedIssue: 838
+  openIssue: 1664
+  commit: 1804
 ---
 path: /home/runner/.x-repo/github.com/decolua/9router
-collectedAt: 2027-01-01T07:33:49Z
+collectedAt: 2027-01-02T07:08:57Z
 loc:
   JavaScript:
-    code: 231738
-    comments: 22261
-    blanks: 27178
-    files: 1774
+    code: 280519
+    comments: 23687
+    blanks: 31025
+    files: 1989
+  Rust:
+    code: 175630
+    comments: 2827
+    blanks: 7268
+    files: 351
   Json:
-    code: 17268
+    code: 81466
     comments: 0
     blanks: 0
-    files: 45
+    files: 232
+  Python:
+    code: 8555
+    comments: 90
+    blanks: 482
+    files: 8
   Css:
-    code: 1389
-    comments: 129
-    blanks: 147
-    files: 4
-  Svg:
-    code: 145
-    comments: 0
-    blanks: 1
-    files: 14
+    code: 2625
+    comments: 246
+    blanks: 269
+    files: 6
   PowerShell:
-    code: 108
-    comments: 4
-    blanks: 18
-    files: 1
-  Dockerfile:
-    code: 70
-    comments: 19
-    blanks: 16
-    files: 1
-  Yaml:
-    code: 28
+    code: 352
+    comments: 8
+    blanks: 21
+    files: 2
+  Svg:
+    code: 285
     comments: 0
     blanks: 2
+    files: 23
+  Dockerfile:
+    code: 120
+    comments: 21
+    blanks: 18
+    files: 2
+  Yaml:
+    code: 102
+    comments: 7
+    blanks: 6
+    files: 2
+  Toml:
+    code: 92
+    comments: 1
+    blanks: 12
+    files: 2
+  Jsx:
+    code: 70
+    comments: 1
+    blanks: 0
+    files: 5
+  Html:
+    code: 6
+    comments: 0
+    blanks: 0
     files: 1
   Sh:
     code: 4
@@ -140,10 +168,10 @@ loc:
     blanks: 5
     files: 1
 total:
-  code: 255843
-  comments: 54516
-  blanks: 40609
-  files: 1964
+  code: 554921
+  comments: 59260
+  blanks: 52355
+  files: 2747
 ---
 
 ---

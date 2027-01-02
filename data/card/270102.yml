@@ -1,0 +1,177 @@
+about:
+  description: "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits."
+  license: MIT
+  homepage: https://9router.com
+  head: ae10bda
+  archived: false
+  latestVersion: "v0.5.35"
+  latestRelease: "v0.5.35"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:08:54Z
+timeline:
+  created: 2026-01-05
+  lastCommit: 2027-01-02
+  lastVersion: 2026-07-16
+  lastRelease: 2026-07-16
+  lastPrerelease: 
+popularity:
+  star: 33867
+  watcher: 129
+  fork: 6615
+  release: 73
+  contributor: 430
+  pullRequest: 3469
+  issue: 2502
+language:
+  JavaScript: 13398569
+  Rust: 11745033
+  Python: 489104
+  CSS: 94182
+  PowerShell: 16352
+  Dockerfile: 6771
+  HTML: 1136
+  Shell: 157
+totalBytes: 25751304
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 0
+    openPR: 210
+    closedIssue: 15
+    openIssue: 120
+    commit: 181
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 0
+    openPR: 382
+    closedIssue: 43
+    openIssue: 248
+    commit: 302
+  last90d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 0
+    openPR: 620
+    closedIssue: 86
+    openIssue: 456
+    commit: 433
+  last180d:
+    since: 2026-07-06
+    release: 2
+    mergedPR: 1
+    openPR: 1178
+    closedIssue: 235
+    openIssue: 1109
+    commit: 887
+  last360d:
+    since: 2026-01-07
+    release: 73
+    mergedPR: 200
+    openPR: 1527
+    closedIssue: 838
+    openIssue: 1664
+    commit: 1745
+  last720d:
+    since: 2025-01-12
+    release: 73
+    mergedPR: 200
+    openPR: 1528
+    closedIssue: 838
+    openIssue: 1664
+    commit: 1804
+total:
+  release: 73
+  mergedPR: 200
+  openPR: 1528
+  closedIssue: 838
+  openIssue: 1664
+  commit: 1804
+---
+path: /home/runner/.x-repo/github.com/decolua/9router
+collectedAt: 2027-01-02T07:08:57Z
+loc:
+  JavaScript:
+    code: 280519
+    comments: 23687
+    blanks: 31025
+    files: 1989
+  Rust:
+    code: 175630
+    comments: 2827
+    blanks: 7268
+    files: 351
+  Json:
+    code: 81466
+    comments: 0
+    blanks: 0
+    files: 232
+  Python:
+    code: 8555
+    comments: 90
+    blanks: 482
+    files: 8
+  Css:
+    code: 2625
+    comments: 246
+    blanks: 269
+    files: 6
+  PowerShell:
+    code: 352
+    comments: 8
+    blanks: 21
+    files: 2
+  Svg:
+    code: 285
+    comments: 0
+    blanks: 2
+    files: 23
+  Dockerfile:
+    code: 120
+    comments: 21
+    blanks: 18
+    files: 2
+  Yaml:
+    code: 102
+    comments: 7
+    blanks: 6
+    files: 2
+  Toml:
+    code: 92
+    comments: 1
+    blanks: 12
+    files: 2
+  Jsx:
+    code: 70
+    comments: 1
+    blanks: 0
+    files: 5
+  Html:
+    code: 6
+    comments: 0
+    blanks: 0
+    files: 1
+  Sh:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 31320
+    blanks: 12513
+    files: 122
+  Text:
+    code: 0
+    comments: 32
+    blanks: 5
+    files: 1
+total:
+  code: 554921
+  comments: 59260
+  blanks: 52355
+  files: 2747
+---
+
+---
